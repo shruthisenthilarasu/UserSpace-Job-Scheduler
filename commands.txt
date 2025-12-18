@@ -1,0 +1,6 @@
+sleep 3
+echo "Hello from process 1"
+ls -la | head -5
+echo "Hello from process 2"
+date
+

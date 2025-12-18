@@ -1,0 +1,18 @@
+# Build artifacts
+scheduler
+*.o
+*.a
+
+# Editor files
+*.swp
+*.swo
+*~
+.DS_Store
+.vscode/
+.idea/
+
+# Debug files
+*.dSYM/
+core
+vgcore.*
+
